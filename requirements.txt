@@ -1,0 +1,6 @@
+# requirements.txt
+gTTS
+assemblyai
+openrouter
+requests
+pywhatkit==5.4 # Para enviar mensagens e gerar a conexão (instável no Replit)
